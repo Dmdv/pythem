@@ -3,7 +3,7 @@ git+git://github.com/kti/python-netfilterqueue
 pyOpenSSL==16.2.0
 decorator==4.0.10
 ecdsa==0.13
-mechanize==0.2.5
+mechanize==0.4.6
 netaddr==0.7.18
 requests==2.10.0
 scapy==2.3.2
